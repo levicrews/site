@@ -24,3 +24,16 @@
   for = "index.xml"
   [headers.values]
     Content-Type = "application/rss+xml"
+
+# Serve the independently deployed public Booklist project.
+[[redirects]]
+  from = "/booklist"
+  to = "https://levi-booklist.netlify.app/"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/booklist/*"
+  to = "https://levi-booklist.netlify.app/:splat"
+  status = 200
+  force = true
